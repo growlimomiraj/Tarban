@@ -196,6 +196,8 @@ document.addEventListener("DOMContentLoaded", () => {
     { selector: ".hero-content", variant: "reveal-left", stagger: 0 },
     { selector: ".hero-visual", variant: "reveal-right", stagger: 0 },
     { selector: ".zip-checker-box", variant: "reveal-scale", stagger: 0 },
+    { selector: ".providers-strip-label", variant: "", stagger: 0 },
+    { selector: ".provider-chip", variant: "reveal-scale", stagger: 70 },
     { selector: ".why-visual", variant: "reveal-left", stagger: 0 },
     { selector: ".why-content .section-title, .why-feature", variant: "", stagger: 100 },
     { selector: ".specialty-section .section-title", variant: "", stagger: 0 },
