@@ -317,6 +317,101 @@ button {
   right: 12px;
 }
 
+/* ================= ZIP CODE CHECKER ================= */
+.zip-checker-section {
+  padding: 0 0 36px;
+}
+
+.zip-checker-box {
+  max-width: 680px;
+  margin: 0 auto;
+}
+
+.zip-checker-form {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: #ffffff;
+  border: 1.5px solid #e6e1fa;
+  border-radius: 999px;
+  padding: 6px 6px 6px 20px;
+  box-shadow: 0 14px 36px rgba(108, 85, 216, 0.12);
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.zip-checker-form:focus-within {
+  border-color: var(--purple-primary);
+  box-shadow: 0 16px 40px rgba(108, 85, 216, 0.2);
+}
+
+.zip-input-wrap {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex: 1;
+  min-width: 0;
+}
+
+.zip-pin-icon {
+  width: 18px;
+  height: 18px;
+  color: var(--purple-primary);
+  flex-shrink: 0;
+}
+
+.zip-input-wrap input {
+  width: 100%;
+  border: none;
+  outline: none;
+  background: transparent;
+  font-family: inherit;
+  font-size: 13.5px;
+  color: var(--text-heading);
+}
+
+.zip-input-wrap input::placeholder {
+  color: var(--text-muted);
+}
+
+.zip-submit-btn {
+  padding: 12px 26px;
+  font-size: 11.5px;
+  flex-shrink: 0;
+}
+
+.zip-checker-result {
+  margin-top: 14px;
+  background: var(--bg-lavender);
+  border: 1px solid #e6e1fa;
+  border-radius: 16px;
+  padding: 16px 20px;
+  text-align: center;
+  font-size: 13px;
+  color: var(--text-heading);
+}
+
+.zip-checker-result strong {
+  color: var(--purple-primary);
+}
+
+.zip-provider-tags {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+  margin: 10px 0 14px;
+}
+
+.zip-provider-tag {
+  background: #ffffff;
+  border: 1px solid #dfd8f8;
+  color: var(--purple-primary);
+  font-size: 11.5px;
+  font-weight: 600;
+  padding: 4px 12px;
+  border-radius: 999px;
+}
+
 /* ================= WHY CHOOSE TURBONET ================= */
 .why-section {
   padding: 72px 0 112px;
@@ -1066,6 +1161,23 @@ button {
 
   .footer {
     padding-bottom: 96px;
+  }
+
+  .hero-section {
+    padding: 32px 0 40px;
+  }
+
+  .zip-checker-section {
+    padding: 4px 0 28px;
+  }
+
+  .zip-checker-form {
+    padding: 5px 5px 5px 14px;
+  }
+
+  .zip-submit-btn {
+    padding: 11px 18px;
+    font-size: 11px;
   }
   .nav-links,
   .nav-actions {

@@ -133,4 +133,42 @@ document.addEventListener("DOMContentLoaded", () => {
       modalFeedback.hidden = false;
     });
   }
+
+  // Inline ZIP Code Availability Checker
+  const zipCheckerForm = document.getElementById("zipCheckerForm");
+  const zipCheckerInput = document.getElementById("zipCheckerInput");
+  const zipCheckerResult = document.getElementById("zipCheckerResult");
+
+  if (zipCheckerForm && zipCheckerInput && zipCheckerResult) {
+    zipCheckerForm.addEventListener("submit", (e) => {
+      e.preventDefault();
+      const zip = zipCheckerInput.value.trim();
+      if (!zip) return;
+
+      zipCheckerResult.innerHTML = `
+        <p>Great news! Top Home Internet, Wi-Fi &amp; Cable TV providers are available in <strong>${zip.replace(/[<>&"']/g, "")}</strong>:</p>
+        <div class="zip-provider-tags">
+          <span class="zip-provider-tag">Spectrum</span>
+          <span class="zip-provider-tag">AT&amp;T</span>
+          <span class="zip-provider-tag">Optimum</span>
+          <span class="zip-provider-tag">WOW!</span>
+          <span class="zip-provider-tag">Kinetic</span>
+        </div>
+        <button type="button" class="btn btn-primary btn-sm" id="zipCallNowBtn">Call Now for Best Deal</button>
+      `;
+      zipCheckerResult.hidden = false;
+
+      const zipCallNowBtn = document.getElementById("zipCallNowBtn");
+      if (zipCallNowBtn) {
+        zipCallNowBtn.addEventListener("click", () => {
+          openModal(
+            `Best Plans for ZIP ${zip}`,
+            "Enter your email to get an instant callback comparing Spectrum, AT&T, Optimum, WOW!, and Kinetic."
+          );
+          if (modalZip) modalZip.value = zip;
+          if (modalEmail) modalEmail.focus();
+        });
+      }
+    });
+  }
 });
