@@ -814,6 +814,10 @@ button {
   padding: 12px 34px;
 }
 
+.pricing-mobile-view {
+  display: none;
+}
+
 /* ================= TESTIMONIALS ================= */
 .testimonials-section {
   padding: 96px 0 108px;
@@ -1178,6 +1182,74 @@ button {
   .zip-submit-btn {
     padding: 11px 18px;
     font-size: 11px;
+  }
+
+  .pricing-table-wrapper {
+    display: none;
+  }
+
+  .pricing-mobile-view {
+    display: block;
+  }
+
+  .pricing-mobile-cards {
+    margin-top: 32px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .pricing-mobile-card {
+    background: #ffffff;
+    border: 1.5px solid #ece8fb;
+    border-radius: 16px;
+    padding: 24px 20px;
+    box-shadow: 0 8px 24px rgba(108, 85, 216, 0.06);
+  }
+
+  .pricing-mobile-card.is-featured {
+    border-color: var(--purple-primary);
+    background: #fcfbff;
+    box-shadow: 0 12px 30px rgba(108, 85, 216, 0.14);
+  }
+
+  .pricing-mobile-top {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    padding-bottom: 16px;
+    margin-bottom: 16px;
+    border-bottom: 1px solid var(--border-light);
+  }
+
+  .pricing-mobile-top .plan-name {
+    margin-bottom: 0;
+    font-size: 17px;
+  }
+
+  .pricing-mobile-top .plan-price {
+    font-size: 28px;
+  }
+
+  .pricing-mobile-top .plan-period {
+    margin-left: 3px;
+    font-size: 12px;
+  }
+
+  .pricing-mobile-features {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 22px;
+  }
+
+  .pricing-mobile-features li {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 13.5px;
+    color: #5f5f6d;
   }
   .nav-links,
   .nav-actions {
