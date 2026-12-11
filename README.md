@@ -1,18 +1,12 @@
-# Turbonet — Turbocharge Your Wifi
+# Turbonet — Home Internet, Wi-Fi, Cable TV & Consultation
 
-Responsive landing page implementation for **Turbonet** (`Tarban` repository).
+Landing page for **Turbonet** (`Tarban` repository), tailored for home connectivity services and top US ISP & cable providers: **Spectrum**, **AT&T**, **Optimum**, **WOW!**, and **Kinetic**.
 
-## Sections
-- Sticky navigation bar with Turbonet rocket logo, links, and Sign up / Log in modal triggers
-- Hero section with 3D Wi-Fi router illustration
-- Why Choose Turbonet (Fast, Reliable, Secure) with floating badges
-- Our Specialty (Offices, Hotels, Retails)
-- Integrate Turbonet With Your System with floating integration nodes
-- The Best Hotspot Solution metrics (`50+`, `10k`, `1M+`)
-- Pricing Plan comparison table (`Collect`, `Engage`, `Provider`)
-- Our Satisfied Costumer interactive carousel
-- Frequently Asked Question 2-column interactive accordion
-- Footer with navigation columns and social links
+## Services Covered
+- **Home Internet & Wi-Fi** — Fiber and cable high-speed home internet with whole-home Wi-Fi
+- **Cable TV** — Live HD/4K Cable TV channels and internet + TV bundle deals
+- **Free Consultation** — Address availability checks, side-by-side provider comparisons, and installation scheduling
+- **Featured Providers** — Spectrum, AT&T, Optimum, WOW!, and Kinetic
 
 ## Run Locally
 Open `index.html` directly in a browser or serve with:

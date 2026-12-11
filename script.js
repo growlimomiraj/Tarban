@@ -49,12 +49,13 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   }
 
-  // Modal for Log in, Sign up, and Plan Selection
+  // Consultation / Availability / Plan Modal
   const modal = document.getElementById("actionModal");
   const modalTitle = document.getElementById("modalTitle");
   const modalSubtitle = document.getElementById("modalSubtitle");
   const modalClose = document.getElementById("modalClose");
   const modalForm = document.getElementById("modalForm");
+  const modalZip = document.getElementById("modalZip");
   const modalEmail = document.getElementById("modalEmail");
   const modalFeedback = document.getElementById("modalFeedback");
 
@@ -63,31 +64,51 @@ document.addEventListener("DOMContentLoaded", () => {
     modalTitle.textContent = title;
     modalSubtitle.textContent = subtitle;
     modalFeedback.hidden = true;
-    modalEmail.value = "";
+    if (modalZip) modalZip.value = "";
+    if (modalEmail) modalEmail.value = "";
     modal.hidden = false;
-    modalEmail.focus();
+    if (modalZip) modalZip.focus();
   }
 
   function closeModal() {
     if (modal) modal.hidden = true;
   }
 
+  const modalCopy = {
+    availability: [
+      "Check Provider Availability",
+      "Enter your ZIP code and email to see Spectrum, AT&T, Optimum, WOW!, and Kinetic plans in your area."
+    ],
+    consultation: [
+      "Book Your Free Consultation",
+      "Share your ZIP code and email—our advisors will compare top home internet, Wi-Fi, and Cable TV bundles for you."
+    ],
+    "service-internet": [
+      "Home Internet & Wi-Fi Plans",
+      "Enter your ZIP code and email to view fiber and cable speeds available at your home."
+    ],
+    "service-tv": [
+      "Cable TV & Bundle Deals",
+      "Enter your ZIP code and email to explore HD/4K Cable TV channel lineups and bundle savings."
+    ]
+  };
+
   document.querySelectorAll("[data-modal]").forEach((trigger) => {
     trigger.addEventListener("click", (e) => {
       e.preventDefault();
       const type = trigger.getAttribute("data-modal");
-      if (type === "login") {
-        openModal("Log in to Turbonet", "Enter your work email to access your hotspot dashboard.");
-      } else {
-        openModal("Create your Turbonet account", "Start your free trial in seconds.");
-      }
+      const [title, subtitle] = modalCopy[type] || modalCopy.consultation;
+      openModal(title, subtitle);
     });
   });
 
   document.querySelectorAll("[data-plan]").forEach((btn) => {
     btn.addEventListener("click", () => {
       const plan = btn.getAttribute("data-plan");
-      openModal(`Select ${plan}`, "Enter your email to activate this Turbonet plan.");
+      openModal(
+        `Select ${plan}`,
+        "Enter your ZIP code and email to check provider eligibility and lock in this rate."
+      );
     });
   });
 
@@ -104,7 +125,7 @@ document.addEventListener("DOMContentLoaded", () => {
   if (modalForm) {
     modalForm.addEventListener("submit", (e) => {
       e.preventDefault();
-      modalFeedback.textContent = `Thanks! We've sent a confirmation link to ${modalEmail.value}.`;
+      modalFeedback.textContent = `Thanks! We found available provider plans for ${modalZip.value} and sent details to ${modalEmail.value}.`;
       modalFeedback.hidden = false;
     });
   }

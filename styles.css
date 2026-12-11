@@ -518,20 +518,41 @@ button {
 .brand-node {
   position: absolute;
   z-index: 3;
-  width: 48px;
-  height: 48px;
+  width: 52px;
+  height: 52px;
   border-radius: 50%;
   background-color: #ffffff;
   border: 1px solid #f0eef9;
   display: flex;
   align-items: center;
   justify-content: center;
-  box-shadow: 0 8px 22px rgba(108, 85, 216, 0.12);
+  box-shadow: 0 8px 22px rgba(108, 85, 216, 0.14);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.brand-node:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 26px rgba(108, 85, 216, 0.22);
 }
 
 .brand-node svg {
-  width: 22px;
-  height: 22px;
+  width: 30px;
+  height: 30px;
+}
+
+.provider-pill {
+  position: absolute;
+  bottom: -18px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 9.5px;
+  font-weight: 600;
+  color: #6c55d8;
+  background: #ffffff;
+  padding: 1px 7px;
+  border-radius: 999px;
+  white-space: nowrap;
+  box-shadow: 0 2px 8px rgba(108, 85, 216, 0.12);
 }
 
 .node-fb {
@@ -982,18 +1003,20 @@ button {
   margin-bottom: 20px;
 }
 
-.modal-card input[type="email"] {
+.modal-card input[type="email"],
+.modal-card input[type="text"] {
   width: 100%;
   padding: 12px 16px;
   border: 1.5px solid #e1ddf4;
   border-radius: 10px;
   font-family: inherit;
   font-size: 13.5px;
-  margin-bottom: 14px;
+  margin-bottom: 12px;
   outline: none;
 }
 
-.modal-card input[type="email"]:focus {
+.modal-card input[type="email"]:focus,
+.modal-card input[type="text"]:focus {
   border-color: var(--purple-primary);
 }
 
