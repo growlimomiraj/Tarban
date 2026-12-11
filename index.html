@@ -1,0 +1,800 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Turbonet — Turbocharge Your Wifi</title>
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='15' fill='%236C55D8'/%3E%3Cpath d='M16 7c3 2.8 4.4 6.2 4.2 10.2L16 20l-4.2-2.8C11.6 13.2 13 9.8 16 7z' fill='%23fff'/%3E%3Ccircle cx='16' cy='13.5' r='1.8' fill='%236C55D8'/%3E%3C/svg%3E"
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Header / Navbar -->
+  <header class="navbar">
+    <div class="container navbar-inner">
+      <a href="#" class="brand-logo" aria-label="Turbonet Home">
+        <svg class="turbonet-svg" viewBox="0 0 175 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <text x="0" y="27" fill="#6C55D8" font-family="Poppins, sans-serif" font-weight="700" font-size="25" letter-spacing="-0.5">Turbonet</text>
+          <!-- Sweeping launch trail under 'et' -->
+          <path d="M84 32C102 35 117 31 131 19" stroke="#6C55D8" stroke-width="2" stroke-linecap="round" />
+          <path d="M98 34C112 34 123 28 133 18" stroke="#9B89EC" stroke-width="1.3" stroke-linecap="round" />
+          <!-- Tilted Rocket Icon -->
+          <g transform="translate(130, 3) rotate(38 11 11)">
+            <path d="M11 1C14.5 4.2 16.2 8.4 16 13.2L11 16.5L6 13.2C5.8 8.4 7.5 4.2 11 1Z" fill="#6C55D8" />
+            <circle cx="11" cy="8.5" r="2.2" fill="#FFFFFF" />
+            <path d="M6 11.2L2.8 14.2L6.2 14.5Z" fill="#8C78E8" />
+            <path d="M16 11.2L19.2 14.2L15.8 14.5Z" fill="#8C78E8" />
+            <path d="M9 16.8L11 21L13 16.8Z" fill="#9B89EC" />
+          </g>
+        </svg>
+      </a>
+
+      <nav class="nav-links" aria-label="Main Navigation">
+        <a href="#about">About</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#why-turbonet">Why Turbonet?</a>
+        <a href="#help">Help</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#" class="nav-login" data-modal="login">Log in</a>
+        <a href="#" class="btn btn-outline btn-sm" data-modal="signup">Sign up</a>
+      </div>
+
+      <button class="mobile-menu-btn" aria-label="Toggle menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero-section">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <h1 class="hero-title">
+            <span class="hero-title-bold">Turbocharge</span>
+            <span class="hero-title-light">Your Wifi</span>
+          </h1>
+          <p class="hero-subtitle">
+            Turbonet gives your wifi the power it needs to attract more visitors,
+            keep guests engaged, and grow your business effortlessly from any location.
+          </p>
+          <div class="hero-cta">
+            <a href="#pricing" class="btn btn-primary">TRY IT NOW</a>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="dot-grid dot-grid-hero-top" aria-hidden="true"></div>
+          <div class="dot-grid dot-grid-hero-bottom" aria-hidden="true"></div>
+          <div class="hero-glow-circle hero-glow-left" aria-hidden="true"></div>
+          <div class="hero-glow-circle hero-glow-right" aria-hidden="true"></div>
+          <img
+            src="assets/hero-wifi.jpg"
+            alt="3D Purple Wi-Fi Router and Signal Illustration"
+            class="hero-img"
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- Why Choose Turbonet -->
+    <section id="why-turbonet" class="why-section">
+      <div class="container why-grid">
+        <div class="why-visual">
+          <div class="dot-grid dot-grid-why" aria-hidden="true"></div>
+          <img
+            src="assets/woman-phone.jpg"
+            alt="Smiling woman sitting cross-legged using her smartphone"
+            class="why-img"
+          />
+          <!-- Floating Purple Icon Badges -->
+          <div class="float-badge badge-fast" title="Fast">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="8.5" r="5" />
+              <path d="M9.5 13L8.5 21L12 18.8L15.5 21L14.5 13" />
+              <path d="M10.5 8.5L11.7 9.7L14 7.3" />
+            </svg>
+          </div>
+          <div class="float-badge badge-reliable" title="Reliable">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="3" />
+              <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9c.26.6.85 1 1.51 1H21a2 2 0 1 1 0 4h-.09c-.66 0-1.25.4-1.51 1z" />
+            </svg>
+          </div>
+          <div class="float-badge badge-secure" title="Secure">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="5" y="11" width="14" height="10" rx="2" fill="currentColor" fill-opacity="0.18" />
+              <path d="M8 11V7a4 4 0 0 1 8 0v4" />
+              <circle cx="12" cy="16" r="1.2" fill="currentColor" stroke="none" />
+            </svg>
+          </div>
+        </div>
+
+        <div class="why-content">
+          <h2 class="section-title">Why Choose Turbonet</h2>
+
+          <div class="why-feature">
+            <h3>Fast</h3>
+            <p>
+              Deliver ultra-fast wifi speeds to every guest automatically without
+              ever slowing down your core business operations.
+            </p>
+          </div>
+
+          <div class="why-feature">
+            <h3>Reliable</h3>
+            <p>
+              Powered by redundant cloud infrastructure with 99.9% uptime to keep
+              every hotspot location connected around the clock.
+            </p>
+          </div>
+
+          <div class="why-feature">
+            <h3>Secure</h3>
+            <p>
+              Keep your business and customer data protected with isolated guest
+              networks, encrypted login portals, and smart access controls.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Our Specialty -->
+    <section id="about" class="specialty-section bg-lavender">
+      <div class="container">
+        <h2 class="section-title text-center">Our Specialty</h2>
+
+        <div class="specialty-grid">
+          <!-- Offices -->
+          <div class="specialty-card">
+            <div class="specialty-icon">
+              <svg viewBox="0 0 110 92" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <!-- Left Wing -->
+                <rect x="12" y="22" width="22" height="62" rx="2" fill="#E9E4FA" stroke="#6C55D8" stroke-width="2" />
+                <line x1="18" y1="32" x2="28" y2="32" stroke="#9B89EC" stroke-width="2" stroke-linecap="round" />
+                <line x1="18" y1="42" x2="28" y2="42" stroke="#9B89EC" stroke-width="2" stroke-linecap="round" />
+                <line x1="18" y1="52" x2="28" y2="52" stroke="#9B89EC" stroke-width="2" stroke-linecap="round" />
+                <line x1="18" y1="62" x2="28" y2="62" stroke="#9B89EC" stroke-width="2" stroke-linecap="round" />
+                <!-- Right Wing -->
+                <rect x="76" y="22" width="22" height="62" rx="2" fill="#E9E4FA" stroke="#6C55D8" stroke-width="2" />
+                <line x1="82" y1="32" x2="92" y2="32" stroke="#9B89EC" stroke-width="2" stroke-linecap="round" />
+                <line x1="82" y1="42" x2="92" y2="42" stroke="#9B89EC" stroke-width="2" stroke-linecap="round" />
+                <line x1="82" y1="52" x2="92" y2="52" stroke="#9B89EC" stroke-width="2" stroke-linecap="round" />
+                <line x1="82" y1="62" x2="92" y2="62" stroke="#9B89EC" stroke-width="2" stroke-linecap="round" />
+                <!-- Center Tower -->
+                <rect x="34" y="10" width="42" height="74" rx="2" fill="#F2EEFD" stroke="#6C55D8" stroke-width="2" />
+                <rect x="42" y="19" width="26" height="4" rx="1" fill="#8C78E8" />
+                <rect x="42" y="28" width="26" height="4" rx="1" fill="#8C78E8" />
+                <rect x="42" y="37" width="26" height="4" rx="1" fill="#8C78E8" />
+                <rect x="42" y="46" width="26" height="4" rx="1" fill="#8C78E8" />
+                <rect x="42" y="55" width="26" height="4" rx="1" fill="#8C78E8" />
+                <!-- Entrance -->
+                <path d="M49 84V69C49 67.3 50.3 66 52 66H58C59.7 66 61 67.3 61 69V84" fill="#DCD4F8" stroke="#6C55D8" stroke-width="2" />
+                <line x1="6" y1="84" x2="104" y2="84" stroke="#6C55D8" stroke-width="2" stroke-linecap="round" />
+              </svg>
+            </div>
+            <h3>Offices</h3>
+            <p>
+              Provide seamless, secure wifi access for employees and visiting
+              clients with branded portals, smart bandwidth policies, and
+              instant guest onboarding.
+            </p>
+            <a href="#pricing" class="btn btn-outline btn-card">LEARN MORE</a>
+          </div>
+
+          <!-- Hotels -->
+          <div class="specialty-card">
+            <div class="specialty-icon">
+              <svg viewBox="0 0 110 92" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <!-- Left Annex -->
+                <rect x="14" y="34" width="20" height="50" rx="1.5" fill="#E9E4FA" stroke="#6C55D8" stroke-width="2" />
+                <rect x="20" y="42" width="4" height="5" rx="0.8" fill="#6C55D8" />
+                <rect x="27" y="42" width="4" height="5" rx="0.8" fill="#6C55D8" />
+                <rect x="20" y="52" width="4" height="5" rx="0.8" fill="#6C55D8" />
+                <rect x="27" y="52" width="4" height="5" rx="0.8" fill="#6C55D8" />
+                <rect x="20" y="62" width="4" height="5" rx="0.8" fill="#6C55D8" />
+                <rect x="27" y="62" width="4" height="5" rx="0.8" fill="#6C55D8" />
+                <!-- Right Annex -->
+                <rect x="76" y="34" width="20" height="50" rx="1.5" fill="#E9E4FA" stroke="#6C55D8" stroke-width="2" />
+                <rect x="80" y="42" width="4" height="5" rx="0.8" fill="#6C55D8" />
+                <rect x="87" y="42" width="4" height="5" rx="0.8" fill="#6C55D8" />
+                <rect x="80" y="52" width="4" height="5" rx="0.8" fill="#6C55D8" />
+                <rect x="87" y="52" width="4" height="5" rx="0.8" fill="#6C55D8" />
+                <rect x="80" y="62" width="4" height="5" rx="0.8" fill="#6C55D8" />
+                <rect x="87" y="62" width="4" height="5" rx="0.8" fill="#6C55D8" />
+                <!-- Main Hotel Building -->
+                <rect x="34" y="12" width="42" height="72" rx="1.5" fill="#F2EEFD" stroke="#6C55D8" stroke-width="2" />
+                <rect x="30" y="10" width="50" height="6" rx="1.5" fill="#DCD4F8" stroke="#6C55D8" stroke-width="2" />
+                <!-- Windows Grid -->
+                <rect x="41" y="24" width="5" height="6" rx="1" fill="#7D68DF" />
+                <rect x="52.5" y="24" width="5" height="6" rx="1" fill="#7D68DF" />
+                <rect x="64" y="24" width="5" height="6" rx="1" fill="#7D68DF" />
+                <rect x="41" y="36" width="5" height="6" rx="1" fill="#7D68DF" />
+                <rect x="52.5" y="36" width="5" height="6" rx="1" fill="#7D68DF" />
+                <rect x="64" y="36" width="5" height="6" rx="1" fill="#7D68DF" />
+                <rect x="41" y="48" width="5" height="6" rx="1" fill="#7D68DF" />
+                <rect x="52.5" y="48" width="5" height="6" rx="1" fill="#7D68DF" />
+                <rect x="64" y="48" width="5" height="6" rx="1" fill="#7D68DF" />
+                <!-- Hotel Lobby Door -->
+                <rect x="46" y="64" width="18" height="20" rx="1" fill="#DCD4F8" stroke="#6C55D8" stroke-width="2" />
+                <line x1="55" y1="64" x2="55" y2="84" stroke="#6C55D8" stroke-width="1.8" />
+                <line x1="8" y1="84" x2="102" y2="84" stroke="#6C55D8" stroke-width="2" stroke-linecap="round" />
+              </svg>
+            </div>
+            <h3>Hotels</h3>
+            <p>
+              Delight your guests from check-in to check-out with high-speed
+              room wifi, PMS integration, tiered speed packages, and customized
+              welcome portals.
+            </p>
+            <a href="#pricing" class="btn btn-outline btn-card">LEARN MORE</a>
+          </div>
+
+          <!-- Retails -->
+          <div class="specialty-card">
+            <div class="specialty-icon">
+              <svg viewBox="0 0 110 92" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <!-- Back Handle -->
+                <path d="M44 26V18C44 12.5 48.9 8 55 8C61.1 8 66 12.5 66 18V26" stroke="#9B89EC" stroke-width="2.2" stroke-linecap="round" />
+                <!-- Shopping Bag Body -->
+                <path d="M27 26H83L89 80C89.2 82.2 87.5 84 85.3 84H24.7C22.5 84 20.8 82.2 21 80L27 26Z" fill="#E9E4FA" stroke="#6C55D8" stroke-width="2.2" stroke-linejoin="round" />
+                <!-- Front Handle Loop -->
+                <path d="M44 33V43C44 48.5 48.9 53 55 53C61.1 53 66 48.5 66 43V33" stroke="#6C55D8" stroke-width="2.2" stroke-linecap="round" />
+                <circle cx="44" cy="33" r="2.2" fill="#6C55D8" />
+                <circle cx="66" cy="33" r="2.2" fill="#6C55D8" />
+                <!-- Subtle Bottom Fold -->
+                <line x1="27" y1="74" x2="83" y2="74" stroke="#9B89EC" stroke-width="1.8" stroke-linecap="round" />
+              </svg>
+            </div>
+            <h3>Retails</h3>
+            <p>
+              Turn store foot traffic into loyal customers by offering free
+              social wifi, capturing shopper insights, and delivering targeted
+              promotions in real time.
+            </p>
+            <a href="#pricing" class="btn btn-outline btn-card">LEARN MORE</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Integrate Turbonet With Your System -->
+    <section class="integrate-section">
+      <div class="container integrate-grid">
+        <div class="integrate-content">
+          <h2 class="section-title">
+            Integrate Turbonet<br />With Your System
+          </h2>
+          <p class="section-desc">
+            Seamlessly connect your hotspot portal with the tools you already
+            use. Sync guest profiles with your CRM, enable one-click social
+            logins, and automate marketing workflows without writing a single
+            line of code.
+          </p>
+        </div>
+
+        <div class="integrate-visual">
+          <div class="dot-grid dot-grid-integrate" aria-hidden="true"></div>
+
+          <!-- Faint network connector lines behind floating brand badges -->
+          <svg class="integrate-lines" viewBox="0 0 260 280" fill="none" aria-hidden="true">
+            <path d="M126 42 L68 92 L126 142 L64 198 L122 232" stroke="#E5E1F8" stroke-width="1.4" stroke-dasharray="4 4" />
+            <line x1="126" y1="42" x2="126" y2="142" stroke="#EFECFB" stroke-width="1.2" />
+            <line x1="68" y1="92" x2="64" y2="198" stroke="#EFECFB" stroke-width="1.2" />
+          </svg>
+
+          <!-- Floating Brand Icon Nodes -->
+          <div class="brand-node node-fb" title="Facebook">
+            <svg viewBox="0 0 24 24" fill="#1877F2">
+              <path d="M12 2C6.48 2 2 6.48 2 12c0 4.99 3.66 9.13 8.44 9.88v-6.99H7.9v-2.89h2.54V9.8c0-2.51 1.49-3.89 3.78-3.89 1.09 0 2.24.19 2.24.19v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56v1.88h2.78l-.44 2.89h-2.34v6.99C18.34 21.13 22 16.99 22 12c0-5.52-4.48-10-10-10z" />
+            </svg>
+          </div>
+          <div class="brand-node node-pp" title="PayPal">
+            <svg viewBox="0 0 24 24" fill="none">
+              <path d="M7.5 19.5H5.2L7.3 6.2C7.4 5.5 8 5 8.7 5H14C16.8 5 18.4 6.4 18 9.1C17.6 11.9 15.6 13.4 12.8 13.4H10.7L9.8 19.5H7.5Z" fill="#003087" />
+              <path d="M10.2 19.5H8.2L9.8 9.2C9.9 8.6 10.4 8.2 11 8.2H15.2C17.5 8.2 18.8 9.3 18.5 11.5C18.1 13.8 16.5 15 14.2 15H12.3L11.5 19.5H10.2Z" fill="#0079C1" fill-opacity="0.85" />
+            </svg>
+          </div>
+          <div class="brand-node node-apple" title="Apple">
+            <svg viewBox="0 0 24 24" fill="#222222">
+              <path d="M16.37 12.68c-.02-2.06 1.68-3.05 1.76-3.1-.96-1.4-2.45-1.59-2.98-1.61-1.27-.13-2.48.75-3.12.75-.65 0-1.64-.73-2.7-.71-1.39.02-2.67.81-3.38 2.05-1.45 2.51-.37 6.23 1.04 8.27.69 1 1.51 2.12 2.59 2.08 1.04-.04 1.43-.67 2.69-.67 1.25 0 1.61.67 2.7.65 1.12-.02 1.83-1.01 2.51-2.01.79-1.16 1.12-2.28 1.14-2.34-.03-.01-2.22-.85-2.25-3.36zM14.32 6.57c.57-.7.96-1.66.85-2.62-.83.03-1.83.55-2.42 1.25-.53.61-.99 1.59-.87 2.53.92.07 1.87-.47 2.44-1.16z" />
+            </svg>
+          </div>
+          <div class="brand-node node-google" title="Google">
+            <svg viewBox="0 0 24 24">
+              <path fill="#4285F4" d="M21.35 11.1H12v2.92h5.35c-.24 1.42-1.45 4.16-5.35 4.16-3.22 0-5.85-2.67-5.85-5.96S8.78 6.26 12 6.26c1.83 0 3.06.78 3.76 1.45l2.56-2.47C16.68 3.7 14.55 2.75 12 2.75 6.89 2.75 2.75 6.89 2.75 12S6.89 21.25 12 21.25c5.34 0 8.88-3.75 8.88-9.04 0-.61-.07-1.07-.15-1.11z" />
+              <path fill="#34A853" d="M3.85 16.43l2.92-2.26c.79 2.38 3.01 4.01 5.23 4.01 1.78 0 3.31-.61 4.4-1.63l2.84 2.2C17.46 20.38 14.95 21.25 12 21.25c-3.68 0-6.86-2.1-8.15-4.82z" />
+              <path fill="#FBBC05" d="M3.85 7.57A9.22 9.22 0 0 0 2.75 12c0 1.59.4 3.09 1.1 4.43l2.92-2.26a5.88 5.88 0 0 1 0-4.34L3.85 7.57z" />
+              <path fill="#EA4335" d="M12 6.26c1.83 0 3.06.78 3.76 1.45l2.56-2.47C16.68 3.7 14.55 2.75 12 2.75c-3.68 0-6.86 2.1-8.15 4.82l2.92 2.26C7.56 7.45 9.61 6.26 12 6.26z" />
+            </svg>
+          </div>
+          <div class="brand-node node-linkedin" title="LinkedIn">
+            <svg viewBox="0 0 24 24" fill="#0A66C2">
+              <path d="M19 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2zM8.34 18.34H5.67V9.76h2.67v8.58zM7 8.59a1.55 1.55 0 1 1 0-3.1 1.55 1.55 0 0 1 0 3.1zm11.34 9.75h-2.66v-4.17c0-1-.02-2.28-1.39-2.28-1.39 0-1.6 1.09-1.6 2.21v4.24h-2.67V9.76h2.56v1.17h.04c.36-.67 1.23-1.39 2.52-1.39 2.7 0 3.2 1.78 3.2 4.09v4.71z" />
+            </svg>
+          </div>
+
+          <img
+            src="assets/woman-laptop.jpg"
+            alt="Smiling woman sitting cross-legged with a laptop"
+            class="integrate-img"
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- The Best Hotspot Solution (Stats Bar) -->
+    <section class="stats-section bg-lavender">
+      <div class="container stats-grid">
+        <div class="stats-intro">
+          <h2 class="section-title">The Best Hotspot<br />Solution</h2>
+          <p class="section-desc">
+            Trusted by businesses worldwide to power fast, reliable guest wifi
+            networks at scale with effortless cloud management.
+          </p>
+        </div>
+
+        <div class="stats-metrics">
+          <div class="stat-item">
+            <div class="stat-value">50+</div>
+            <div class="stat-label">countries</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-value">10k</div>
+            <div class="stat-label">active install</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-value">1M+</div>
+            <div class="stat-label">login per month</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pricing Plan -->
+    <section id="pricing" class="pricing-section">
+      <div class="container">
+        <div class="pricing-table-wrapper">
+          <table class="pricing-table">
+            <thead>
+              <tr>
+                <th class="pricing-heading-cell" scope="col">
+                  <h2 class="section-title">Pricing Plan</h2>
+                </th>
+                <th class="plan-col-header" scope="col">
+                  <div class="plan-name">Collect</div>
+                  <div class="plan-price">$10</div>
+                  <div class="plan-period">/month</div>
+                </th>
+                <th class="plan-col-header" scope="col">
+                  <div class="plan-name">Engage</div>
+                  <div class="plan-price">$25</div>
+                  <div class="plan-period">/month</div>
+                </th>
+                <th class="plan-col-header" scope="col">
+                  <div class="plan-name">Provider</div>
+                  <div class="plan-price">$50</div>
+                  <div class="plan-period">/month</div>
+                </th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Free Hotspot</td>
+                <td><span class="check-icon" aria-label="Included">✓</span></td>
+                <td><span class="check-icon" aria-label="Included">✓</span></td>
+                <td><span class="check-icon" aria-label="Included">✓</span></td>
+              </tr>
+              <tr>
+                <td>Custom Login Page</td>
+                <td><span class="check-icon" aria-label="Included">✓</span></td>
+                <td><span class="check-icon" aria-label="Included">✓</span></td>
+                <td><span class="check-icon" aria-label="Included">✓</span></td>
+              </tr>
+              <tr>
+                <td>Social Login</td>
+                <td><span class="check-icon" aria-label="Included">✓</span></td>
+                <td><span class="check-icon" aria-label="Included">✓</span></td>
+                <td><span class="check-icon" aria-label="Included">✓</span></td>
+              </tr>
+              <tr>
+                <td>Analytics Dashboard</td>
+                <td></td>
+                <td><span class="check-icon" aria-label="Included">✓</span></td>
+                <td><span class="check-icon" aria-label="Included">✓</span></td>
+              </tr>
+              <tr>
+                <td>Email &amp; SMS Capture</td>
+                <td></td>
+                <td><span class="check-icon" aria-label="Included">✓</span></td>
+                <td><span class="check-icon" aria-label="Included">✓</span></td>
+              </tr>
+              <tr>
+                <td>Landing Page Redirection</td>
+                <td></td>
+                <td><span class="check-icon" aria-label="Included">✓</span></td>
+                <td><span class="check-icon" aria-label="Included">✓</span></td>
+              </tr>
+              <tr>
+                <td>Unlimited Bandwidth</td>
+                <td></td>
+                <td></td>
+                <td><span class="check-icon" aria-label="Included">✓</span></td>
+              </tr>
+              <tr>
+                <td>24/7 Support</td>
+                <td></td>
+                <td></td>
+                <td><span class="check-icon" aria-label="Included">✓</span></td>
+              </tr>
+            </tbody>
+            <tfoot>
+              <tr>
+                <td></td>
+                <td>
+                  <button class="btn-plan-text" data-plan="Collect ($10/month)">Select Plan</button>
+                </td>
+                <td>
+                  <button class="btn-plan-text" data-plan="Engage ($25/month)">Select Plan</button>
+                </td>
+                <td>
+                  <button class="btn btn-primary btn-plan-solid" data-plan="Provider ($50/month)">Select Plan</button>
+                </td>
+              </tr>
+            </tfoot>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- Our Satisfied Costumer -->
+    <section class="testimonials-section bg-lavender">
+      <div class="container">
+        <div class="testimonials-header">
+          <h2 class="section-title">Our Satisfied Costumer</h2>
+          <div class="carousel-controls">
+            <button class="carousel-btn" id="prevTestimonial" aria-label="Previous testimonials" disabled>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="19" y1="12" x2="5" y2="12" />
+                <polyline points="12 19 5 12 12 5" />
+              </svg>
+            </button>
+            <button class="carousel-btn active" id="nextTestimonial" aria-label="Next testimonials">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="5" y1="12" x2="19" y2="12" />
+                <polyline points="12 5 19 12 12 19" />
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        <div class="testimonials-grid" id="testimonialsGrid">
+          <!-- Slide 1 (visible by default) -->
+          <article class="testimonial-card" data-slide="0">
+            <div class="testimonial-author">
+              <img src="assets/avatar-1.jpg" alt="David Thomas" class="author-avatar" />
+              <div>
+                <h3 class="author-name">David Thomas</h3>
+                <p class="author-role">CEO, Horizon Co.</p>
+              </div>
+            </div>
+            <p class="testimonial-quote">
+              "Turbonet completely transformed how we offer guest wifi across
+              all our office branches. Setup took minutes and our team loves the
+              analytics dashboard and reliability."
+            </p>
+          </article>
+
+          <article class="testimonial-card" data-slide="0">
+            <div class="testimonial-author">
+              <img src="assets/avatar-2.jpg" alt="Sarah White" class="author-avatar" />
+              <div>
+                <h3 class="author-name">Sarah White</h3>
+                <p class="author-role">Hotel Manager</p>
+              </div>
+            </div>
+            <p class="testimonial-quote">
+              "Our guests immediately noticed the faster login experience and
+              stronger connection. Integrating Turbonet with our front-desk
+              system has saved our staff hours every week."
+            </p>
+          </article>
+
+          <article class="testimonial-card" data-slide="0">
+            <div class="testimonial-author">
+              <img src="assets/avatar-3.jpg" alt="Thomas Baker" class="author-avatar" />
+              <div>
+                <h3 class="author-name">Thomas Baker</h3>
+                <p class="author-role">Retail Director</p>
+              </div>
+            </div>
+            <p class="testimonial-quote">
+              "With social login and automated welcome offers, our retail stores
+              saw a measurable jump in repeat visits. Turbonet is by far the
+              best hotspot solution we have used."
+            </p>
+          </article>
+
+          <!-- Slide 2 (hidden by default, shown via arrow) -->
+          <article class="testimonial-card is-hidden" data-slide="1">
+            <div class="testimonial-author">
+              <img src="assets/avatar-2.jpg" alt="Elena Brooks" class="author-avatar" />
+              <div>
+                <h3 class="author-name">Elena Brooks</h3>
+                <p class="author-role">Operations Lead</p>
+              </div>
+            </div>
+            <p class="testimonial-quote">
+              "Managing wifi for 12 coworking spaces used to be a headache.
+              Turbonet centralized everything into one clean cloud dashboard
+              with zero downtime."
+            </p>
+          </article>
+
+          <article class="testimonial-card is-hidden" data-slide="1">
+            <div class="testimonial-author">
+              <img src="assets/avatar-3.jpg" alt="Marcus Reed" class="author-avatar" />
+              <div>
+                <h3 class="author-name">Marcus Reed</h3>
+                <p class="author-role">IT Administrator</p>
+              </div>
+            </div>
+            <p class="testimonial-quote">
+              "Security and speed were our top priorities. Turbonet keeps our
+              internal network completely isolated while giving visitors an
+              effortless connection."
+            </p>
+          </article>
+
+          <article class="testimonial-card is-hidden" data-slide="1">
+            <div class="testimonial-author">
+              <img src="assets/avatar-1.jpg" alt="Liam Carter" class="author-avatar" />
+              <div>
+                <h3 class="author-name">Liam Carter</h3>
+                <p class="author-role">Cafe Chain Owner</p>
+              </div>
+            </div>
+            <p class="testimonial-quote">
+              "Every single cafe location runs on Turbonet now. Our customers
+              love the instant login and we built a 15,000+ loyalty list in just
+              a few months."
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Frequently Asked Question -->
+    <section id="help" class="faq-section">
+      <div class="container">
+        <h2 class="section-title text-center">Frequently Asked Question</h2>
+
+        <div class="faq-grid">
+          <!-- Left Column -->
+          <div class="faq-col">
+            <div class="faq-item is-open">
+              <button class="faq-question" aria-expanded="true">
+                <span>What is Turbonet and how does it work?</span>
+                <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="6 9 12 15 18 9" />
+                </svg>
+              </button>
+              <div class="faq-answer">
+                <p>
+                  Turbonet is a cloud-based smart wifi hotspot platform that
+                  connects to your existing routers. It lets you create branded
+                  splash pages, authenticate guests via social or email login,
+                  and track real-time analytics from a single dashboard.
+                </p>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button class="faq-question" aria-expanded="false">
+                <span>Do I need special hardware to use Turbonet?</span>
+                <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="6 9 12 15 18 9" />
+                </svg>
+              </button>
+              <div class="faq-answer">
+                <p>
+                  No special hardware is required. Turbonet is compatible with
+                  most major commercial routers and access points, and we also
+                  offer plug-and-play Turbonet routers if you prefer an
+                  all-in-one setup.
+                </p>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button class="faq-question" aria-expanded="false">
+                <span>Can I upgrade or change my plan at any time?</span>
+                <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="6 9 12 15 18 9" />
+                </svg>
+              </button>
+              <div class="faq-answer">
+                <p>
+                  Yes, you can upgrade, downgrade, or cancel your subscription
+                  directly from your dashboard at any time with no long-term
+                  contracts or hidden fees.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Column -->
+          <div class="faq-col">
+            <div class="faq-item is-open">
+              <button class="faq-question" aria-expanded="true">
+                <span>How does Turbonet integrate with my CRM?</span>
+                <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="6 9 12 15 18 9" />
+                </svg>
+              </button>
+              <div class="faq-answer">
+                <p>
+                  Turbonet includes native one-click integrations with popular
+                  CRM, email marketing, and payment platforms. Every verified
+                  guest login can automatically sync contacts, trigger welcome
+                  campaigns, and enrich your customer insights.
+                </p>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button class="faq-question" aria-expanded="false">
+                <span>Is guest wifi separated from my private network?</span>
+                <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="6 9 12 15 18 9" />
+                </svg>
+              </button>
+              <div class="faq-answer">
+                <p>
+                  Absolutely. Turbonet enforces full VLAN and client isolation
+                  so guest traffic never touches your point-of-sale devices,
+                  internal servers, or private office network.
+                </p>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button class="faq-question" aria-expanded="false">
+                <span>What kind of customer support is included?</span>
+                <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="6 9 12 15 18 9" />
+                </svg>
+              </button>
+              <div class="faq-answer">
+                <p>
+                  All plans include email and knowledge-base support, while our
+                  Provider plan includes dedicated 24/7 priority live support
+                  and assisted multi-site onboarding.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer bg-lavender">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#" class="brand-logo" aria-label="Turbonet Home">
+            <svg class="turbonet-svg" viewBox="0 0 175 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <text x="0" y="27" fill="#6C55D8" font-family="Poppins, sans-serif" font-weight="700" font-size="25" letter-spacing="-0.5">Turbonet</text>
+              <path d="M84 32C102 35 117 31 131 19" stroke="#6C55D8" stroke-width="2" stroke-linecap="round" />
+              <path d="M98 34C112 34 123 28 133 18" stroke="#9B89EC" stroke-width="1.3" stroke-linecap="round" />
+              <g transform="translate(130, 3) rotate(38 11 11)">
+                <path d="M11 1C14.5 4.2 16.2 8.4 16 13.2L11 16.5L6 13.2C5.8 8.4 7.5 4.2 11 1Z" fill="#6C55D8" />
+                <circle cx="11" cy="8.5" r="2.2" fill="#FFFFFF" />
+                <path d="M6 11.2L2.8 14.2L6.2 14.5Z" fill="#8C78E8" />
+                <path d="M16 11.2L19.2 14.2L15.8 14.5Z" fill="#8C78E8" />
+                <path d="M9 16.8L11 21L13 16.8Z" fill="#9B89EC" />
+              </g>
+            </svg>
+          </a>
+          <p class="footer-desc">
+            Turbonet empowers businesses of every size to deliver fast, secure,
+            and engaging guest wifi experiences anywhere in the world.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Products</h4>
+          <ul>
+            <li><a href="#pricing">Hotspot Router</a></li>
+            <li><a href="#pricing">Cloud Dashboard</a></li>
+            <li><a href="#pricing">Mobile App</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Services</h4>
+          <ul>
+            <li><a href="#about">Office Network</a></li>
+            <li><a href="#about">Hotel Network</a></li>
+            <li><a href="#about">Retail Network</a></li>
+            <li><a href="#about">Event Network</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Supports</h4>
+          <ul>
+            <li><a href="#help">Help Center</a></li>
+            <li><a href="#help">Contact Us</a></li>
+            <li><a href="#help">Tutorials</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>About Us</h4>
+          <ul>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#">Careers</a></li>
+            <li><a href="#">Blog</a></li>
+            <li><a href="#">Press</a></li>
+            <li><a href="#">Community</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="copyright">Turbonet Copyright 2020. All rights reserved.</p>
+        <div class="social-links">
+          <a href="#" aria-label="Facebook">
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <path d="M12 2.04c-5.5 0-10 4.49-10 10.02 0 5 3.66 9.15 8.44 9.9v-7H7.9v-2.9h2.54V9.85c0-2.51 1.49-3.89 3.78-3.89 1.09 0 2.23.19 2.23.19v2.47h-1.26c-1.24 0-1.63.77-1.63 1.56v1.88h2.78l-.45 2.9h-2.33v7a10 10 0 0 0 8.44-9.9c0-5.53-4.5-10.02-10-10.02z" />
+            </svg>
+          </a>
+          <a href="#" aria-label="Twitter">
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <path d="M22.46 6c-.77.35-1.6.58-2.46.69a4.3 4.3 0 0 0 1.88-2.38 8.59 8.59 0 0 1-2.72 1.04 4.28 4.28 0 0 0-7.29 3.9A12.14 12.14 0 0 1 3.15 4.9a4.28 4.28 0 0 0 1.32 5.71 4.24 4.24 0 0 1-1.94-.54v.05a4.28 4.28 0 0 0 3.43 4.2 4.27 4.27 0 0 1-1.93.07 4.28 4.28 0 0 0 4 2.97A8.58 8.58 0 0 1 2 19.54a12.1 12.1 0 0 0 6.56 1.92c7.88 0 12.2-6.53 12.2-12.2 0-.19 0-.37-.01-.56A8.72 8.72 0 0 0 22.46 6z" />
+            </svg>
+          </a>
+          <a href="#" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2zm-.2 2A3.6 3.6 0 0 0 4 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6C20 5.61 18.39 4 16.4 4H7.6zm9.65 1.5a1.25 1.25 0 1 1 0 2.5 1.25 1.25 0 0 1 0-2.5zM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10zm0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6z" />
+            </svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Interactive Modal (for Log in / Sign up / Plan Selection) -->
+  <div class="modal-backdrop" id="actionModal" hidden>
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" id="modalClose" aria-label="Close modal">&times;</button>
+      <h3 id="modalTitle">Get Started with Turbonet</h3>
+      <p id="modalSubtitle">Enter your email to continue.</p>
+      <form id="modalForm">
+        <input type="email" id="modalEmail" placeholder="you@company.com" required />
+        <button type="submit" class="btn btn-primary btn-full">Continue</button>
+      </form>
+      <p class="modal-feedback" id="modalFeedback" hidden></p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
