@@ -145,8 +145,9 @@ document.addEventListener("DOMContentLoaded", () => {
       const zip = zipCheckerInput.value.trim();
       if (!zip) return;
 
+      const safeZip = zip.replace(/[<>&"']/g, "");
       zipCheckerResult.innerHTML = `
-        <p>Great news! Top Home Internet, Wi-Fi &amp; Cable TV providers are available in <strong>${zip.replace(/[<>&"']/g, "")}</strong>:</p>
+        <p>Great news! Top Home Internet, Wi-Fi &amp; Cable TV providers are available in <strong>${safeZip}</strong>:</p>
         <div class="zip-provider-tags">
           <span class="zip-provider-tag">Spectrum</span>
           <span class="zip-provider-tag">AT&amp;T</span>
@@ -162,7 +163,7 @@ document.addEventListener("DOMContentLoaded", () => {
       if (zipCallNowBtn) {
         zipCallNowBtn.addEventListener("click", () => {
           openModal(
-            `Best Plans for ZIP ${zip}`,
+            `Best Plans for ZIP ${safeZip}`,
             "Enter your email to get an instant callback comparing Spectrum, AT&T, Optimum, WOW!, and Kinetic."
           );
           if (modalZip) modalZip.value = zip;
@@ -170,5 +171,108 @@ document.addEventListener("DOMContentLoaded", () => {
         });
       }
     });
+  }
+
+  // ================= SCROLL ANIMATIONS & PROGRESS BAR =================
+  const progressBar = document.createElement("div");
+  progressBar.className = "scroll-progress-bar";
+  document.body.prepend(progressBar);
+
+  function updateScrollUI() {
+    const scrollTop = window.scrollY || document.documentElement.scrollTop;
+    const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+    const pct = docHeight > 0 ? Math.min(100, (scrollTop / docHeight) * 100) : 0;
+    progressBar.style.width = `${pct}%`;
+    if (navbar) {
+      navbar.classList.toggle("is-scrolled", scrollTop > 18);
+    }
+  }
+
+  window.addEventListener("scroll", updateScrollUI, { passive: true });
+  updateScrollUI();
+
+  // Assign scroll reveal classes + staggered delays across sections
+  const revealGroups = [
+    { selector: ".hero-content", variant: "reveal-left", stagger: 0 },
+    { selector: ".hero-visual", variant: "reveal-right", stagger: 0 },
+    { selector: ".zip-checker-box", variant: "reveal-scale", stagger: 0 },
+    { selector: ".why-visual", variant: "reveal-left", stagger: 0 },
+    { selector: ".why-content .section-title, .why-feature", variant: "", stagger: 100 },
+    { selector: ".specialty-section .section-title", variant: "", stagger: 0 },
+    { selector: ".specialty-card", variant: "", stagger: 120 },
+    { selector: ".integrate-content", variant: "reveal-left", stagger: 0 },
+    { selector: ".integrate-visual", variant: "reveal-right", stagger: 0 },
+    { selector: ".stats-intro", variant: "reveal-left", stagger: 0 },
+    { selector: ".stat-item", variant: "reveal-scale", stagger: 120 },
+    { selector: ".pricing-table-wrapper, .pricing-mobile-view .section-title", variant: "", stagger: 0 },
+    { selector: ".pricing-mobile-card", variant: "", stagger: 110 },
+    { selector: ".testimonials-header", variant: "", stagger: 0 },
+    { selector: ".testimonial-card:not(.is-hidden)", variant: "", stagger: 120 },
+    { selector: ".faq-section .section-title", variant: "", stagger: 0 },
+    { selector: ".faq-item", variant: "", stagger: 75 },
+    { selector: ".footer-brand, .footer-col", variant: "", stagger: 80 }
+  ];
+
+  const allRevealEls = [];
+  revealGroups.forEach(({ selector, variant, stagger }) => {
+    const els = document.querySelectorAll(selector);
+    els.forEach((el, idx) => {
+      el.classList.add("reveal");
+      if (variant) el.classList.add(variant);
+      if (stagger > 0) el.style.setProperty("--reveal-delay", `${idx * stagger}ms`);
+      allRevealEls.push(el);
+    });
+  });
+
+  const prefersReduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  if (!prefersReduced && "IntersectionObserver" in window) {
+    document.documentElement.classList.add("js-reveal-ready");
+
+    const revealObserver = new IntersectionObserver(
+      (entries, observer) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("is-visible");
+            observer.unobserve(entry.target);
+          }
+        });
+      },
+      { threshold: 0.12, rootMargin: "0px 0px -40px 0px" }
+    );
+
+    allRevealEls.forEach((el) => revealObserver.observe(el));
+  }
+
+  // Animated Stat Counter on Scroll (50+, 10k, 1M+)
+  const statValues = document.querySelectorAll(".stat-value");
+  if (!prefersReduced && "IntersectionObserver" in window && statValues.length) {
+    const statObserver = new IntersectionObserver(
+      (entries, observer) => {
+        entries.forEach((entry) => {
+          if (!entry.isIntersecting) return;
+          const el = entry.target;
+          const raw = el.textContent.trim();
+          const match = raw.match(/^(\d+)(.*)$/);
+          if (match) {
+            const target = parseInt(match[1], 10);
+            const suffix = match[2];
+            const duration = 1100;
+            const start = performance.now();
+            function tick(now) {
+              const progress = Math.min((now - start) / duration, 1);
+              const eased = 1 - Math.pow(1 - progress, 3);
+              const val = Math.max(1, Math.round(target * eased));
+              el.textContent = `${val}${suffix}`;
+              if (progress < 1) requestAnimationFrame(tick);
+              else el.textContent = raw;
+            }
+            requestAnimationFrame(tick);
+          }
+          observer.unobserve(el);
+        });
+      },
+      { threshold: 0.4 }
+    );
+    statValues.forEach((el) => statObserver.observe(el));
   }
 });
