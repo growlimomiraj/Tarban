@@ -336,7 +336,7 @@ button {
 
 /* ================= ZIP CODE CHECKER ================= */
 .zip-checker-section {
-  padding: 0 0 36px;
+  padding: 12px 0 8px;
 }
 
 .zip-checker-box {
@@ -1266,7 +1266,7 @@ html.js-reveal-ready .reveal.is-visible {
   }
 
   .zip-checker-section {
-    padding: 4px 0 28px;
+    padding: 8px 0 12px;
   }
 
   .zip-checker-form {

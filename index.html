@@ -55,6 +55,33 @@
   </header>
 
   <main>
+    <!-- Inline ZIP Code Availability Checker (top, right after header) -->
+    <section id="zip-checker" class="zip-checker-section">
+      <div class="container">
+        <div class="zip-checker-box">
+          <form class="zip-checker-form" id="zipCheckerForm">
+            <div class="zip-input-wrap">
+              <svg class="zip-pin-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                <circle cx="12" cy="10" r="3" />
+              </svg>
+              <input
+                type="text"
+                id="zipCheckerInput"
+                placeholder="Enter your ZIP code"
+                inputmode="numeric"
+                maxlength="10"
+                required
+                aria-label="Enter your ZIP code"
+              />
+            </div>
+            <button type="submit" class="btn btn-primary zip-submit-btn">CHECK ZIP</button>
+          </form>
+          <div class="zip-checker-result" id="zipCheckerResult" hidden></div>
+        </div>
+      </div>
+    </section>
+
     <!-- Hero Section -->
     <section class="hero-section">
       <div class="container hero-grid">
@@ -79,33 +106,6 @@
           <div class="hero-glow-circle hero-glow-left" aria-hidden="true"></div>
           <div class="hero-glow-circle hero-glow-right" aria-hidden="true"></div>
           <img src="assets/hero-wifi.jpg" alt="3D Purple Wi-Fi Router and Signal Illustration" class="hero-img" />
-        </div>
-      </div>
-    </section>
-
-    <!-- Inline ZIP Code Availability Checker -->
-    <section id="zip-checker" class="zip-checker-section">
-      <div class="container">
-        <div class="zip-checker-box">
-          <form class="zip-checker-form" id="zipCheckerForm">
-            <div class="zip-input-wrap">
-              <svg class="zip-pin-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
-                <circle cx="12" cy="10" r="3" />
-              </svg>
-              <input
-                type="text"
-                id="zipCheckerInput"
-                placeholder="Enter your ZIP code to check providers..."
-                inputmode="numeric"
-                maxlength="10"
-                required
-                aria-label="Enter your ZIP code"
-              />
-            </div>
-            <button type="submit" class="btn btn-primary zip-submit-btn">CHECK ZIP</button>
-          </form>
-          <div class="zip-checker-result" id="zipCheckerResult" hidden></div>
         </div>
       </div>
     </section>
