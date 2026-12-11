@@ -75,6 +75,10 @@ document.addEventListener("DOMContentLoaded", () => {
   }
 
   const modalCopy = {
+    call: [
+      "Call Now — Instant Callback",
+      "Enter your ZIP code and email and a specialist will connect you with the best Spectrum, AT&T, Optimum, WOW!, or Kinetic offer."
+    ],
     availability: [
       "Check Provider Availability",
       "Enter your ZIP code and email to see Spectrum, AT&T, Optimum, WOW!, and Kinetic plans in your area."
