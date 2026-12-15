@@ -159,21 +159,9 @@ document.addEventListener("DOMContentLoaded", () => {
           <span class="zip-provider-tag">WOW!</span>
           <span class="zip-provider-tag">Kinetic</span>
         </div>
-        <button type="button" class="btn btn-primary btn-sm" id="zipCallNowBtn">Call Now for Best Deal</button>
+        <a href="tel:+18888672236" class="btn btn-primary btn-sm">Call Now: 1-888-867-2236</a>
       `;
       zipCheckerResult.hidden = false;
-
-      const zipCallNowBtn = document.getElementById("zipCallNowBtn");
-      if (zipCallNowBtn) {
-        zipCallNowBtn.addEventListener("click", () => {
-          openModal(
-            `Best Plans for ZIP ${safeZip}`,
-            "Enter your email to get an instant callback comparing Spectrum, AT&T, Optimum, WOW!, and Kinetic."
-          );
-          if (modalZip) modalZip.value = zip;
-          if (modalEmail) modalEmail.focus();
-        });
-      }
     });
   }
 
